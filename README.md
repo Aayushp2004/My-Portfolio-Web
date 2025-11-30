@@ -1,43 +1,46 @@
-# Personal Portfolio Website — Aayush Prajapati
+# 🌐 Personal Portfolio Website — Aayush Prajapati
 
-This is my personal portfolio website built using React.js, Tailwind CSS, Framer Motion, Font Awesome, and Vite.  
-It showcases my skills, projects, certificates, and work experience as a developer.
+This is my personal portfolio website built using **React.js, Tailwind CSS, Framer Motion, Font Awesome and Vite**.  
+It highlights my skills, projects, certificates, and overall journey as a developer.
 
-🔗 Live Portfolio:  
-https://aayushprajapati.netlify.app
+🔗 **Live Portfolio:**  
+👉 https://aayushprajapati.netlify.app
+
+---
+---
+
+## 🛠 Tech Stack
+- ⚛️ React.js  
+- 🎨 Tailwind CSS  
+- 🎬 Framer Motion (Animations)
+- ✨ Font Awesome
+- ⌨️ Typewriter Effect  
+- 🚀 Vite  
+- 🛠 Tools: VS Code, Git & GitHub  
 
 ---
 
-## Tech Stack
-- React.js
-- Tailwind CSS
-- Framer Motion
-- Typewriter Effect
-- Font Awesome
-- Vite
-- Tools: VS Code, Git & GitHub
+## ✨ Features
+- 📱 Fully responsive (Mobile + Laptop)
+- 🌀 Smooth animations using Framer Motion
+- 💬 Typewriter text effect on hero section
+- 🧾 Resume download option
+- 🏆 Certificates included
+- 🔗 Contact links for LinkedIn, GitHub & Email
 
 ---
 
-## Features
-- Fully responsive (Mobile + Laptop)
-- Smooth animations using Framer Motion
-- Professional one-page portfolio with multiple sections
-- Option to download resume
-- Certificates added
-- Direct links to LinkedIn, GitHub, and Email
+## 📂 Sections Included
+- 🏠 Home
+- 👨‍💻 About
+- 🧠 Skills
+- 🚀 Projects
+- 🏅 Certificates
+- 📞 Contact
+- 🔻 Footer
 
 ---
 
-## Sections Included
-- Home
-- About
-- Skills
-- Projects
-- Certificates
-- Contact
-- Footer
+## 💻 Run Project Locally
 
-
-
-1. Clone the repository
+1️⃣ Clone the repository  
